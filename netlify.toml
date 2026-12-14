@@ -3,5 +3,5 @@
   publish = "_site"
 
 [build.environment]
-  NODE_VERSION = "26.15.0"
+  NODE_VERSION = "26"
   YARN_VERSION = "1.22.0"
