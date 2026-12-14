@@ -1,5 +1,11 @@
 {
-  "extends": [
-    "config:base"
+  "extends": ["config:recommended", "group:allNonMajor", "schedule:monthly"],
+  "minimumReleaseAge": "7 days",
+  "packageRules": [
+    {
+      "description": "Small updates merge by themselves once CI shows the built site is unchanged",
+      "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
+      "automerge": true
+    }
   ]
 }
