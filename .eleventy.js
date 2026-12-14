@@ -2,7 +2,7 @@ const { DateTime } = require("luxon");
 const { execSync } = require("child_process");
 const path = require("path");
 const syntaxHighlight = require("@11ty/eleventy-plugin-syntaxhighlight");
-const rssPlugin = require("@11ty/eleventy-plugin-rss");
+const rssPlugin = require("@11ty/eleventy-plugin-rss").default;
 const markdownIt = require("markdown-it");
 const markdownItEleventyImg = require("markdown-it-eleventy-img");
 
@@ -259,7 +259,7 @@ module.exports = function(eleventyConfig) {
 
   // Shortcodes
   eleventyConfig.addShortcode("image", async function(src, alt, classes = "") {
-    const Image = require("@11ty/eleventy-img");
+    const Image = require("@11ty/eleventy-img").default;
     let metadata = await Image(src, {
       widths: [300, 600, null],
       formats: ["webp", "jpeg"],
