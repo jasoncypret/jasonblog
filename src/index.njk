@@ -1,8 +1,8 @@
 ---
 title: Jason Cypret — Building the interface between humans and AI
-description: Head of Product Experience at Worlds. Twenty years shipping product as an AI orchestrator with deep product, design and engineering roots.
+description: Head of Product Experience at QofAI. Twenty years shipping product as an AI orchestrator with deep product, design and engineering roots.
 og_title: Jason Cypret — Building the interface between humans and AI
-og_description: Head of Product Experience at Worlds. Twenty years shipping product — product, design and engineering in one loop instead of three handoffs.
+og_description: Head of Product Experience at QofAI. Twenty years shipping product — product, design and engineering in one loop instead of three handoffs.
 layout: ds
 navOnHero: true
 ---
@@ -286,45 +286,20 @@ navOnHero: true
 </div>
 {% endif %}
 
-{# ------------------------------------------------------ Worlds splash -- #}
+{# --------------------------------------------------------- Now splash -- #}
 <div data-theme="dark">
-  <section class="wsplash" data-reveal>
+  <section class="wsplash wsplash--now" data-reveal>
     <div class="wsplash__in">
-      <p class="wsplash__eyebrow">{{ home.worlds.eyebrow }}</p>
-      <img class="wsplash__mark" src="{{ home.worlds.mark }}" alt="Worlds">
-      <h2 class="wsplash__h">{{ home.worlds.title }}</h2>
-      <p class="wsplash__lede">{{ home.worlds.description }}</p>
-      {% if home.worlds.description2 %}<p class="wsplash__lede">{{ home.worlds.description2 }}</p>{% endif %}
+      <p class="wsplash__eyebrow">{{ home.now.eyebrow }}</p>
+      <img class="wsplash__mark" src="{{ home.now.mark }}" alt="{{ home.now.name }}">
+      <h2 class="wsplash__h">{{ home.now.title }}</h2>
+      <p class="wsplash__lede">{{ home.now.description }}</p>
+      <p class="wsplash__lede">{{ home.now.description2 }}</p>
       <div class="wsplash__actions">
-        {{ button("See the work", home.worlds.href, "inverse", "md", "rounded", "", "arrow-right") }}
-        <a class="wsplash__link" href="{{ home.worlds.secondaryUrl }}" target="_blank" rel="noopener">
-          {{ home.worlds.secondaryLabel }} <i class="icon-arrow-up-right-from-square" aria-hidden="true"></i>
-        </a>
+        {{ button(home.now.linkLabel, home.now.linkUrl, "inverse", "md", "rounded", "", "arrow-up-right-from-square", true) }}
       </div>
     </div>
-    {% if home.worlds.video %}
-      <div class="wsplash__shot">
-        <video autoplay muted loop playsinline preload="auto" poster="{{ home.worlds.image }}">
-          <source src="{{ home.worlds.video }}" type="video/mp4">
-        </video>
-        {{ muteToggle() }}
-      </div>
-    {% elif home.worlds.image %}
-      <div class="wsplash__shot">
-        <img src="{{ home.worlds.image }}" alt="{{ home.worlds.imageAlt }}" loading="lazy">
-      </div>
-    {% endif %}
   </section>
-  <div class="specband">
-    <div class="specband__in">
-      {% for spec in home.worlds.specs %}
-        <div>
-          <p class="specband__k">{{ spec.k }}</p>
-          <p class="specband__v">{{ spec.v }}</p>
-        </div>
-      {% endfor %}
-    </div>
-  </div>
 </div>
 
 {# ----------------------------------------------------- Selected work -- #}

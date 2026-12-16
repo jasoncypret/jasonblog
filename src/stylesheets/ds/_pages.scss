@@ -339,6 +339,7 @@
 .resume__logo--dark { display: none; @include tokens.when-dark { display: block; } }
 .resume__logo--light { @include tokens.when-dark { display: none; } }
 
+.resume__logo--qofai { height: 48px; }
 .resume__logo--worlds { height: 66px; }
 .resume__logo--power { height: 66px; }
 .resume__logo--boxboard { height: 40px; }

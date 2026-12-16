@@ -266,7 +266,7 @@ html.js .wsplash__shot img.is-loaded {
   white-space: nowrap;
 }
 
-/* --- Worlds splash ------------------------------------------------------- */
+/* --- Now splash ---------------------------------------------------------- */
 .wsplash {
   position: relative;
   display: flex;
@@ -275,6 +275,9 @@ html.js .wsplash__shot img.is-loaded {
   padding: var(--space-4xl) 0 0;
   overflow: hidden;
 }
+/* Current role: same layout as the old Worlds splash, no product shot. */
+.wsplash--now { background: var(--grad-qofai); }
+.wsplash--now .wsplash__h { max-width: 17ch; }
 .wsplash__in { width: 100%; max-width: var(--container-max); margin: 0 auto; padding: 0 var(--space-md) 80px; }
 .wsplash__eyebrow {
   font-size: 13px;
