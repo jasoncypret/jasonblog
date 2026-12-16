@@ -45,10 +45,16 @@
   "approach": "I've spent twenty years on both sides of the handoff, leading design and engineering orgs and writing the code myself. AI collapsed that gap. Today I take ideas from concept to production directly, and I build the systems and team habits that let a small team use AI to move like a big one.",
   "work": [
     {
-      "years": "2025—Present",
+      "years": "2026—Present",
+      "title": "Head of Product Experience",
+      "company": "QofAI",
+      "description": "Leading product experience, from the platform and its design to the software we build inside client companies alongside management."
+    },
+    {
+      "years": "2025—2026",
       "title": "Head of Product Experience",
       "company": "Worlds",
-      "description": "Leading design and front-end engineering for a physical-AI platform. Unified three codebases into one product, brought design in-house, hired the team and shipped AI-native features, from voice agents to dashboards that agents build over MCP."
+      "description": "Led design and front-end engineering for a physical-AI platform. Unified three codebases into one product, brought design in-house, hired the team and shipped AI-native features, from voice agents to dashboards that agents build over MCP."
     },
     {
       "years": "2014—Present",
@@ -69,18 +75,24 @@
       "description": "Took a credentialing platform from R&D to market. It's now used by school districts and universities nationwide."
     }
   ],
-  "worlds": {
+  "now": {
     "eyebrow": "What I'm building now",
+    "mark": "/media/logos/qofai-brand-wht.svg",
+    "name": "QofAI",
+    "title": "Finding the value buried in how work gets done.",
+    "description": "I lead Product Experience at QofAI, from the platform and its design to the software we build inside client companies, right alongside the people who run them.",
+    "description2": "QofAI helps private equity-backed companies get ready for a sale. It ties the decisions a company makes every day to its general ledger, so leaders can see what each improvement is worth and buyers can test the proof.",
+    "linkLabel": "Visit QofAI",
+    "linkUrl": "https://qofai.com"
+  },
+  "worlds": {
+    "eyebrow": "2025—2026",
     "mark": "/media/logos/worlds-brand-wht.svg",
     "title": "Making physical AI usable.",
-    "description": "I lead Product Experience at Worlds, covering design and front-end engineering for a platform where organizations direct, search and act on their physical AI in real time, with agentic workflows and reasoning AI across live camera networks.",
-    "description2": "In my first year, three codebases became one product on one design system, design moved in-house, the demo went live in any environment, and AI agents can now build dashboards on their own. Along the way the product helped win national retail, QSR, logistics and federal customers.",
-    "href": "/companies/worlds/",
+    "description": "I led Product Experience at Worlds, covering design and front-end engineering for a platform where organizations direct, search and act on their physical AI in real time, with agentic workflows and reasoning AI across live camera networks.",
+    "description2": "In just over a year, three codebases became one product on one design system, design moved in-house, the demo went live in any environment, and AI agents learned to build dashboards on their own. Along the way the product helped win national retail, QSR, logistics and federal customers.",
     "secondaryLabel": "Visit Worlds",
     "secondaryUrl": "https://worlds.io",
-    "image": "/media/companies/worlds/year-in-review_thumb.jpg",
-    "imageAlt": "Worlds IQ — searching a live camera network and mapping results in real time",
-    "video": "/media/companies/worlds/year-in-review.mp4",
     "specs": [
       {
         "k": "Codebases unified into one product",
@@ -97,6 +109,17 @@
     ]
   },
   "major": [
+    {
+      "brand": "worlds",
+      "logo": "/media/logos/worlds-brand-wht.svg",
+      "name": "Worlds",
+      "title": "Making physical AI usable.",
+      "description": "Led design and front-end engineering for a platform where people direct, search and act on live camera networks. Three codebases became one product on one design system, with design led in-house.",
+      "image": "/media/companies/worlds/year-in-review_thumb.jpg",
+      "href": "/companies/worlds/",
+      "quote": "The UI is just the surface. Underneath is a system people need to understand, trust and use.",
+      "side": "right"
+    },
     {
       "brand": "power",
       "logo": "/media/companies/power/shared/power-logo.svg",

@@ -62,7 +62,7 @@
 /* --- Core: video mute toggle ---------------------------------------------
    Overlaid on an autoplaying hero video (which has to start muted to
    autoplay at all) — the only way a visitor can actually turn on the sound.
-   Positioned by the parent — see .wsplash__shot / .wHero__video. */
+   Positioned by the parent — see .wHero__video. */
 .video-mute {
   position: absolute;
   z-index: 2;

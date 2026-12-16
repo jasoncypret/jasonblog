@@ -201,7 +201,7 @@ html.js [data-reveal].is-revealed { opacity: 1; transform: none; }
 /* --- Lazy-image placeholders --------------------------------------------
    .jc-article__image and .jc-showcase__container (in _components.scss)
    already carry a brand-gradient background that doubles as a
-   placeholder. These three spots don't have one, so they get a neutral
+   placeholder. These two spots don't have one, so they get a neutral
    shimmer sweep instead of popping in against empty space. The sweep
    itself is harmless without JS (just a static-ish background under
    whatever paints there); only the opacity-hiding + animated sweep need
@@ -211,21 +211,18 @@ html.js [data-reveal].is-revealed { opacity: 1; transform: none; }
   100% { background-position: -200% 0; }
 }
 .latest__thumb,
-.speak__strip img,
-.wsplash__shot img {
+.speak__strip img {
   background: linear-gradient(100deg, var(--surface-tile) 35%, var(--border-strong) 50%, var(--surface-tile) 65%);
   background-size: 250% 100%;
 }
 html.js .latest__thumb,
-html.js .speak__strip img,
-html.js .wsplash__shot img {
+html.js .speak__strip img {
   opacity: 0;
   animation: imgShimmer 1.6s ease-in-out infinite;
   transition: opacity var(--dur-reveal) var(--ease-reveal);
 }
 html.js .latest__thumb.is-loaded,
-html.js .speak__strip img.is-loaded,
-html.js .wsplash__shot img.is-loaded {
+html.js .speak__strip img.is-loaded {
   opacity: 1;
   animation: none;
   background: none;
@@ -266,7 +263,7 @@ html.js .wsplash__shot img.is-loaded {
   white-space: nowrap;
 }
 
-/* --- Worlds splash ------------------------------------------------------- */
+/* --- Now splash ---------------------------------------------------------- */
 .wsplash {
   position: relative;
   display: flex;
@@ -275,6 +272,9 @@ html.js .wsplash__shot img.is-loaded {
   padding: var(--space-4xl) 0 0;
   overflow: hidden;
 }
+/* Current role: same layout as the old Worlds splash, no product shot. */
+.wsplash--now { background: var(--grad-qofai); }
+.wsplash--now .wsplash__h { max-width: 17ch; }
 .wsplash__in { width: 100%; max-width: var(--container-max); margin: 0 auto; padding: 0 var(--space-md) 80px; }
 .wsplash__eyebrow {
   font-size: 13px;
@@ -297,19 +297,6 @@ html.js .wsplash__shot img.is-loaded {
 .wsplash__lede { font-size: var(--text-lg); line-height: 1.55; color: rgba(255, 255, 255, .72); margin: 0 0 var(--space-md); max-width: 56ch; }
 .wsplash__lede:last-of-type { margin-bottom: 36px; }
 .wsplash__actions { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; }
-.wsplash__link { color: var(--white); font-weight: var(--weight-semibold); display: inline-flex; gap: var(--space-xs); align-items: center; }
-.wsplash__link:hover { color: var(--white); opacity: .75; }
-.wsplash__shot { position: relative; width: 100%; max-width: var(--container-max); margin: 0 auto; padding: 0 var(--space-md); font-size: 0; line-height: 0; }
-.wsplash__shot img,
-.wsplash__shot video {
-  width: 100%;
-  display: block;
-  border-radius: var(--radius-bento) var(--radius-bento) 0 0;
-  border: 1px solid rgba(255, 255, 255, .14);
-  border-bottom: 0;
-  box-shadow: 0 -20px 80px rgba(0, 0, 0, .5);
-  background: #000;
-}
 
 .specband { background: #050508; border-top: 1px solid rgba(255, 255, 255, .08); }
 .specband__in {

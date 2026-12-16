@@ -9,13 +9,23 @@
   "roles": [
     {
       "title": "Head of Product Experience",
+      "company": "QofAI",
+      "years": "2026—Present",
+      "logo": "/media/logos/qofai-logo-blk.svg",
+      "logoDark": "/media/logos/qofai-logo-wht.svg",
+      "logoClass": "qofai",
+      "href": "https://qofai.com",
+      "description": "Leading product experience across QofAI, from the platform and its design to the software we build inside client companies alongside management. QofAI helps private equity-backed companies get ready for a sale, with each improvement tied back to the general ledger."
+    },
+    {
+      "title": "Head of Product Experience",
       "company": "Worlds",
-      "years": "2025—Present",
+      "years": "2025—2026",
       "logo": "/media/logos/worlds-logo-blk.svg",
       "logoDark": "/media/logos/worlds-logo-wht.svg",
       "logoClass": "worlds",
       "href": "https://worlds.io",
-      "description": "Leading design and front-end engineering for a physical-AI platform. Unified three codebases into one product, brought design in-house, hired the team and shipped AI-native features, from voice agents to dashboards that agents build over MCP."
+      "description": "Led design and front-end engineering for a physical-AI platform. Unified three codebases into one product, brought design in-house, hired the team and shipped AI-native features, from voice agents to dashboards that agents build over MCP."
     },
     {
       "title": "Vice President of User Experience",
