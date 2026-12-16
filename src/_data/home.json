@@ -91,12 +91,8 @@
     "title": "Making physical AI usable.",
     "description": "I led Product Experience at Worlds, covering design and front-end engineering for a platform where organizations direct, search and act on their physical AI in real time, with agentic workflows and reasoning AI across live camera networks.",
     "description2": "In just over a year, three codebases became one product on one design system, design moved in-house, the demo went live in any environment, and AI agents learned to build dashboards on their own. Along the way the product helped win national retail, QSR, logistics and federal customers.",
-    "href": "/companies/worlds/",
     "secondaryLabel": "Visit Worlds",
     "secondaryUrl": "https://worlds.io",
-    "image": "/media/companies/worlds/year-in-review_thumb.jpg",
-    "imageAlt": "Worlds IQ — searching a live camera network and mapping results in real time",
-    "video": "/media/companies/worlds/year-in-review.mp4",
     "specs": [
       {
         "k": "Codebases unified into one product",
