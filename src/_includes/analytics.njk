@@ -1,0 +1,4 @@
+{#- Visitor counts (OC-1678). Renders nothing until src/_data/analytics.json has a GoatCounter code. -#}
+{%- if analytics.goatcounter %}
+<script data-goatcounter="https://{{ analytics.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+{%- endif %}
